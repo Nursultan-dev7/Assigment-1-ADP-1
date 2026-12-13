@@ -1,0 +1,46 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+)
+
+func main() {
+	reader := bufio.NewReader(os.Stdin)
+
+	for {
+		fmt.Println("=== Assignment 1 ===")
+		fmt.Println("1. Library")
+		fmt.Println("2. Shapes")
+		fmt.Println("3. Company")
+		fmt.Println("4. Bank")
+		fmt.Println("0. Exit")
+		fmt.Print("> ")
+
+		var choice int
+		if _, err := fmt.Fscan(reader, &choice); err != nil {
+			fmt.Println("Please enter a number.")
+			reader.ReadString('\n')
+			continue
+		}
+
+		switch choice {
+		case 0:
+			fmt.Println("Goodbye!")
+			return
+		case 1:
+			fmt.Println("Library is not implemented yet.")
+		case 2:
+			fmt.Println("Shapes are not implemented yet.")
+		case 3:
+			fmt.Println("Company is not implemented yet.")
+		case 4:
+			fmt.Println("Bank is not implemented yet.")
+		default:
+			fmt.Println("Unknown option.")
+		}
+
+		fmt.Println()
+	}
+}
