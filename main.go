@@ -6,6 +6,7 @@ import (
 	"os"
 
 	"github.com/Nursultan-dev7/assignment1/library"
+	"github.com/Nursultan-dev7/assignment1/shapes"
 )
 
 func main() {
@@ -35,7 +36,7 @@ func main() {
 		case 1:
 			library.RunMenu()
 		case 2:
-			fmt.Println("Shapes are not implemented yet.")
+			shapes.RunDemo()
 		case 3:
 			fmt.Println("Company is not implemented yet.")
 		case 4:
