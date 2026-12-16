@@ -4,6 +4,8 @@ import (
 	"bufio"
 	"fmt"
 	"os"
+
+	"github.com/Nursultan-dev7/assignment1/library"
 )
 
 func main() {
@@ -24,13 +26,14 @@ func main() {
 			reader.ReadString('\n')
 			continue
 		}
+		reader.ReadString('\n')
 
 		switch choice {
 		case 0:
 			fmt.Println("Goodbye!")
 			return
 		case 1:
-			fmt.Println("Library is not implemented yet.")
+			library.RunMenu()
 		case 2:
 			fmt.Println("Shapes are not implemented yet.")
 		case 3:
