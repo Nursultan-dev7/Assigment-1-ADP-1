@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/Nursultan-dev7/assignment1/company"
 	"github.com/Nursultan-dev7/assignment1/library"
 	"github.com/Nursultan-dev7/assignment1/shapes"
 )
@@ -38,7 +39,7 @@ func main() {
 		case 2:
 			shapes.RunDemo()
 		case 3:
-			fmt.Println("Company is not implemented yet.")
+			company.RunDemo()
 		case 4:
 			fmt.Println("Bank is not implemented yet.")
 		default:
