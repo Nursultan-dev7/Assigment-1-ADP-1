@@ -18,4 +18,4 @@ The current `Library.Books` map is useful for lookup but maps do not promise ins
 
 ## 5. Checkpoint / self-check
 
-I used the self-check route for this project and recorded it because the classmate checkpoint was not completed in this chat. The manual review checked the required package folders, duplicate-book handling, the 3-4-5 triangle values, and the bank rules for invalid operations. The executable checks still need to be run in a terminal where Go is available: `go run .`, `go vet ./...` and `gofmt -w .`. If those checks reveal a defect after Go is configured, I will fix it in a separate Git commit.
+I used the self-check route for this project and recorded it because the classmate checkpoint was not completed in this chat. The manual review checked the required package folders, duplicate-book handling, the 3-4-5 triangle values, and the bank rules for invalid operations. After installing Go 1.27.5, I ran `gofmt -w .`, `go vet ./...`, `go test ./...` and a full `go run .` session on 18 December 2026. The checks passed: all packages compiled, `go vet` reported no problems, and the menus handled successful and rejected operations as expected.
