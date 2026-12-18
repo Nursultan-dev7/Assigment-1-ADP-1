@@ -36,13 +36,13 @@ func main() {
 			fmt.Println("Goodbye!")
 			return
 		case 1:
-			library.RunMenu()
+			library.RunMenu(reader)
 		case 2:
 			shapes.RunDemo()
 		case 3:
 			company.RunDemo()
 		case 4:
-			bank.RunMenu()
+			bank.RunMenu(reader)
 		default:
 			fmt.Println("Unknown option.")
 		}

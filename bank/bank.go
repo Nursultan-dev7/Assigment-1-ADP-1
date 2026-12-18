@@ -3,7 +3,6 @@ package bank
 import (
 	"bufio"
 	"fmt"
-	"os"
 	"strconv"
 	"strings"
 )
@@ -61,9 +60,8 @@ func (a *BankAccount) GetBalance() float64 {
 }
 
 // RunMenu starts the console menu for the bank exercise.
-func RunMenu() {
+func RunMenu(reader *bufio.Reader) {
 	account := NewBankAccount("A-001", "Assignment Student")
-	reader := bufio.NewReader(os.Stdin)
 
 	for {
 		fmt.Println("=== Bank ===")

@@ -3,15 +3,13 @@ package library
 import (
 	"bufio"
 	"fmt"
-	"os"
 	"strconv"
 	"strings"
 )
 
 // RunMenu starts the console menu for the library exercise.
-func RunMenu() {
+func RunMenu(reader *bufio.Reader) {
 	library := NewLibrary()
-	reader := bufio.NewReader(os.Stdin)
 
 	for {
 		fmt.Println("=== Library ===")
